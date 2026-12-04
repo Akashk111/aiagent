@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #090b16;
+  --surface: #17152b;
+  --foreground: #f8fafc;
+  --muted: #a1a1aa;
+}
+
+html,
+body {
+  background-color: #090b16;
+  color: #f8fafc;
+  font-family: var(--font-body), system-ui, -apple-system, sans-serif;
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090b16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 212, 255, 0.55);
+}
+
+@keyframes fxAmbientDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(24px, -18px, 0) scale(1.06);
+  }
+}
+
+.fx-ambient-1 {
+  animation: fxAmbientDrift 16s ease-in-out infinite;
+}
+
+.fx-ambient-2 {
+  animation: fxAmbientDrift 20s ease-in-out infinite reverse;
+}
+
+.fx-card {
+  position: relative;
+  transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1),
+    border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fx-card:hover {
+  border-color: rgba(192, 132, 252, 0.45);
+  box-shadow: 0 16px 36px -10px rgba(139, 92, 246, 0.26),
+    0 0 20px -4px rgba(0, 212, 255, 0.16);
+}
+
+.fx-btn {
+  transition: transform 0.15s ease-out, box-shadow 0.2s ease, opacity 0.15s ease;
+}
+
+.fx-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px -6px rgba(139, 92, 246, 0.48),
+    0 0 12px -4px rgba(0, 212, 255, 0.22);
+}
+
+.fx-btn:active {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-ambient-1,
+  .fx-ambient-2 {
+    animation: none !important;
+  }
+  .fx-card,
+  .fx-btn {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-[#17152B]/85 backdrop-blur-md border border-[#2C294A] rounded-2xl;
+  }
+}
