@@ -218,3 +218,19 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 >>>>>>> df5d4df11940c159bc717a037f01f14a5481fe9a
+
+
+---
+
+## Member 3 — AI Operations Copilot Agent (Gemini, RAG, Tools & Multilingual)
+
+- **Modules:** `agent.py`, `prompts.py`, `intent_classifier.py`, `rag.py`, `tools.py`, `approval.py`, `language.py`, `formatter.py`
+- **Sample Data:** `data/catalog.txt`, `data/store_policies.txt`, `data/operations_data.json`
+- **Tests (49 passing, no API key required):**
+  ```bash
+  pytest -v test_intent.py test_rag.py test_tools.py test_multilingual_whatsapp.py
+  ```
+- **Interactive CLI (requires `GOOGLE_API_KEY` in `.env`):**
+  ```bash
+  python3 agent.py
+  ```

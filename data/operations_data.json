@@ -1,0 +1,48 @@
+{
+  "orders": {
+    "ORD-1001": {
+      "order_id": "ORD-1001",
+      "customer_name": "Ramesh Sharma",
+      "item": "India Gate Basmati Rice (5 kg)",
+      "quantity": 2,
+      "total_amount_inr": 1240,
+      "status": "out_for_delivery",
+      "delivery_address": "12 MG Road, Camp, Pune"
+    },
+    "ORD-1002": {
+      "order_id": "ORD-1002",
+      "customer_name": "Priya Nair",
+      "item": "Aashirvaad Shudh Chakki Atta (10 kg)",
+      "quantity": 1,
+      "total_amount_inr": 460,
+      "status": "delivered",
+      "delivery_address": "45 Kothrud Main Road, Pune"
+    }
+  },
+  "payments": {
+    "PAY-5001": {
+      "payment_id": "PAY-5001",
+      "order_id": "ORD-1001",
+      "amount_inr": 1240,
+      "method": "UPI",
+      "status": "paid"
+    },
+    "PAY-5002": {
+      "payment_id": "PAY-5002",
+      "order_id": "ORD-1002",
+      "amount_inr": 460,
+      "method": "COD",
+      "status": "pending"
+    }
+  },
+  "complaints": {
+    "CMP-3001": {
+      "complaint_id": "CMP-3001",
+      "customer_name": "Priya Nair",
+      "order_id": "ORD-1002",
+      "issue": "Outer bag had a minor tear on delivery",
+      "refund_requested": false,
+      "status": "open"
+    }
+  }
+}
